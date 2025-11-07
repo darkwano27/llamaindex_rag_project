@@ -1,0 +1,8 @@
+llama-index
+llama-index-vector-stores-qdrant
+fastapi
+uvicorn
+qdrant-client
+python-dotenv
+python-multipart
+pytest
